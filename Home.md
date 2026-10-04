@@ -1,5 +1,7 @@
 [Welcome to the openMSX wiki!](https://github.com/barionleg/openMSX/wiki/Home/)
 
+lokalt: 2 ​ 3 D:\KIM\I_VICE_13\files files\MSIExtractor_v4.01
+
 https://barionleg.github.io/openMSX/doc/manual/index.html
 
 <img width="942" height="441" alt="image" src="https://github.com/user-attachments/assets/b2b905b2-17ef-4733-bd72-61b7c4960684" />
