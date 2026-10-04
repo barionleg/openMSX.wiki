@@ -1,5 +1,6 @@
 [Welcome to the openMSX wiki!](https://github.com/barionleg/openMSX/wiki/Home/)
 
+<img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/f8b17373-f551-498b-9701-3b377072f921" />
 
 
 ----------------------------------------------------------------------------
