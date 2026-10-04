@@ -1,5 +1,15 @@
 [Welcome to the openMSX wiki!](https://github.com/barionleg/openMSX/wiki/Home/)
 
+https://barionleg.github.io/openMSX/doc/manual/index.html
+
+<img width="942" height="441" alt="image" src="https://github.com/user-attachments/assets/b2b905b2-17ef-4733-bd72-61b7c4960684" />
+
+<img width="680" height="455" alt="image" src="https://github.com/user-attachments/assets/fd548e52-a822-4cc6-8c5c-5eb242e937d1" />
+
+
+<img width="648" height="508" alt="image" src="https://github.com/user-attachments/assets/3ebb68e2-9e87-4f5d-87b7-beff031e3c84" />
+
+
 <img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/f8b17373-f551-498b-9701-3b377072f921" />
 
 
